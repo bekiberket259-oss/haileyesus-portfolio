@@ -1,0 +1,155 @@
+
+.education-section {
+  position: relative;
+  padding: 110px 8%;
+  background: #080b12;
+  scroll-margin-top: 80px;
+}
+
+.education-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.education-heading {
+  margin-bottom: 55px;
+}
+
+.education-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #929eaf;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.education-heading h2 {
+  color: #f5f7fb;
+  font-size: clamp(35px, 5.5vw, 68px);
+  font-weight: 800;
+  letter-spacing: -3px;
+}
+
+.education-heading h2 span {
+  color: #398bff;
+}
+
+.education-heading > p {
+  color: #929eaf;
+  font-size: 15px;
+  margin-top: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.education-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 38px;
+  border: 1px solid rgba(255,255,255,.09);
+  background: #101621;
+  border-radius: 8px;
+}
+
+.education-icon {
+  color: #398bff;
+  padding: 16px;
+  border: 1px solid rgba(57,139,255,.25);
+  background: rgba(57,139,255,.08);
+  border-radius: 8px;
+}
+
+.education-details {
+  flex: 1;
+}
+
+.education-level {
+  color: #398bff;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.education-details h3 {
+  color: #f5f7fb;
+  font-size: 25px;
+  margin: 12px 0 5px;
+}
+
+.education-details h4 {
+  color: #aab6c8;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.education-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 22px 0;
+}
+
+.education-meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #929eaf;
+  font-size: 12px;
+}
+
+.education-meta svg {
+  color: #398bff;
+}
+
+.education-details > p {
+  color: #929eaf;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.education-number {
+  color: #398bff;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.education-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 55px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  color: #68778b;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 600px) {
+  .education-section {
+    padding: 85px 6%;
+  }
+
+  .education-item {
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .education-details h3 {
+    font-size: 21px;
+  }
+
+  .education-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .education-footer {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}

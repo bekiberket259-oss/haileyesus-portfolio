@@ -1,0 +1,95 @@
+
+@import "tailwindcss";
+
+/* ==============================
+   PREMIUM PORTFOLIO DESIGN SYSTEM
+============================== */
+
+:root {
+  font-family: Inter, sans-serif;
+  color: #f5f7fb;
+  background: #080b12;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --background: #080b12;
+  --surface: #101621;
+  --surface-light: #171f2d;
+  --accent: #398bff;
+  --accent-glow: #176bff;
+  --text-primary: #f5f7fb;
+  --text-secondary: #929eaf;
+  --border: rgba(255, 255, 255, 0.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+/* Premium scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263b5c;
+  border-radius: 10px;
+}
+
+/* Reusable accent */
+
+.blue-text {
+  color: var(--accent);
+}
+
+.blue-glow {
+  box-shadow: 0 0 35px rgba(57, 139, 255, 0.15);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
